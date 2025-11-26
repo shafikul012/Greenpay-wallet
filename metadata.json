@@ -1,0 +1,5 @@
+{
+  "name": "GreenPay Wallet",
+  "description": "A modern digital wallet application to send and receive money, and track your transaction history.",
+  "requestFramePermissions": []
+}
